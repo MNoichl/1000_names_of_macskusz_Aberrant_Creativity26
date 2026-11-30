@@ -1,1 +1,1 @@
-# 1000_names_of_macskusz_Aberrant_Creativity26
+# macskusz_documentation
