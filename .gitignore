@@ -3,3 +3,7 @@
 Wuppertal.odt
 Wuppertal_application.odt
 wuppertal_application/
+
+# Local high-resolution book scans (web copies live in assets/books/)
+Book I/
+Book II/

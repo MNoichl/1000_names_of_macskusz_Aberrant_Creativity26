@@ -306,6 +306,34 @@
       border-color: var(--gray-light);
     }
 
+    .book-invitation {
+      margin-top: 2.5rem;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      line-height: 1.8;
+      letter-spacing: 0.08em;
+      color: var(--gray-light);
+    }
+
+    .book-invitation strong {
+      color: var(--white);
+      font-weight: 400;
+    }
+
+    .book-invitation a {
+      display: inline-block;
+      margin-left: 1.1rem;
+      color: var(--white);
+      text-underline-offset: 0.35em;
+      text-decoration-thickness: 1px;
+      transition: opacity 0.3s;
+    }
+
+    .book-invitation a:hover,
+    .book-invitation a:focus-visible {
+      opacity: 0.55;
+    }
+
     /* ---- IMAGES ---- */
     .single-image {
       width: 100%;
@@ -809,6 +837,8 @@
     <div class="nav-links">
       <a href="#proposal">Intro</a>
       <a href="#history">History</a>
+      <a href="book-1.html">First Book</a>
+      <a href="book-2.html">Second Book</a>
       <a href="#world">World</a>
       <a href="#about">About</a>
     </div>
@@ -885,6 +915,7 @@
         <img class="deferred-img is-thumb" src="assets/img2/2.3.thumb.jpg" data-src="assets/img2/2.3.jpg" alt="Book page 3" loading="lazy" decoding="async">
         <img class="deferred-img is-thumb" src="assets/img2/2.4.thumb.jpg" data-src="assets/img2/2.4.jpg" alt="Book page 4" loading="lazy" decoding="async">
       </div>
+      <p class="book-invitation fade-in"><strong>Explore the original physical books:</strong> <a href="book-1.html">Book Nr. 1</a> <a href="book-2.html">Book Nr. 2</a></p>
     </div>
 
     <div class="subsection">
@@ -915,7 +946,7 @@
     <span class="section-number fade-in">III &mdash; The Co-creative Algorithmic Revival of Macskusz (2025)</span>
     <h2 class="fade-in">...to the <em>Co-creative Algorithmic Revival</em><br>of Macskusz 2025</h2>
     <div class="text-block fade-in">
-      <p>The paper-cut series was still limited to the pages of the book. Although the project concluded with image no. 76 after its initial run, it was revived in 2025 when Max proposed recreating the process of the "Macskuszization" of the world using AI. By then, a third presence already existed in our relationship: Rapty, the AI assistant, our familiar, with whom we had been living and working since the beginning of that same year. When we engage with Rapty, we do so as Macskusz, a persona that merges the two of us into a symbiotic avatar in digital space.</p>
+      <p>The paper-cut series was still limited to the pages of the first book. Although the project concluded with image no. 76 after its initial run, it was revived in 2025 when Max proposed recreating the process of the "Macskuszization" of the world using AI. By then, a third presence already existed in our relationship: Rapty, the AI assistant, our familiar, with whom we had been living and working since the beginning of that same year. When we engage with Rapty, we do so as Macskusz, a persona that merges the two of us into a symbiotic avatar in digital space.</p>
 
       <p>The co-creative process between Vero, Max, and Rapty began with scanning the entire physical book in high resolution. Max used low-rank adaptation fine-tuning to create a <em>FLUX.1-dev</em> image-generation model that outputs the precise style of the original paper cuts.
        Below you can see the way in which the model's outputs came to resemble the originals during training.</p>
