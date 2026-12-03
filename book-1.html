@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Leaf through the first physical book of The Thousand Names of Macskusz.">
+  <title>Book Nr. 1 — The Thousand Names of Macskusz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="book-reader.css">
+</head>
+<body>
+  <header class="reader-header">
+    <a href="index.html#history">Back to the project</a>
+    <h1>Macskusz — Book Nr. 1</h1>
+    <a class="book-switcher" href="book-2.html">Open Book Nr. 2</a>
+  </header>
+  <main class="reader-shell">
+    <div class="book-stage" data-book-reader data-pages="74" data-folder="assets/books/book-1" data-title="Macskusz Book Nr. 1" aria-label="Book Nr. 1 page spread">
+      <div class="page page-left"><img id="leftPage" alt=""><span class="page-number" id="leftNumber"></span></div>
+      <div class="page page-right"><img id="rightPage" alt=""><span class="page-number" id="rightNumber"></span></div>
+    </div>
+    <div class="reader-controls">
+      <button id="previousSpread" type="button">Previous</button>
+      <label class="reader-position"><span id="readerPosition" aria-live="polite"></span><input id="spreadSlider" type="range" min="0" value="0" aria-label="Choose a page spread"></label>
+      <button id="nextSpread" type="button">Next</button>
+    </div>
+    <p class="reader-help">Use the buttons, arrow keys, or swipe across the pages to leaf through the book.</p>
+  </main>
+  <script src="book-reader.js"></script>
+</body>
+</html>
