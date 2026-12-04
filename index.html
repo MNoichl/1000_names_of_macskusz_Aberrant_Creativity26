@@ -800,8 +800,21 @@
         grid-template-columns: 1fr;
       }
 
+      nav {
+        align-items: flex-start;
+        font-size: 0.875rem;
+      }
+
       nav .nav-links {
-        display: none;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 0.45rem;
+        text-align: right;
+      }
+
+      nav .nav-links a {
+        padding: 0.1rem 0;
       }
 
       .filmstrip img {
